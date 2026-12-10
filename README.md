@@ -1,10 +1,11 @@
 # Hi, I'm Mkyuki1221
 
 ## About Me
-- 関西大学で応用情報工学について学んでいます
+- 電気電子と情報工学の幅広い領域を広く浅く学んできました。
+- 現在は情報工学を中心に音響や光学、探索手法について学んでいます。
 
 ## Tech Stack
-
+Java,C,Python,JavaScript,HTML,CSS
 ## GitHub Stats
 
 ## Featured Projects
