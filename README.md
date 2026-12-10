@@ -8,7 +8,9 @@
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=C&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?logo=python&logoColor=ffdd54) ![HTML](https://shields.io/badge/HTML-f06529?logo=html5&logoColor=white&labelColor=f06529) ![CSS](https://img.shields.io/badge/-CSS-1572B6?logo=css&logoColor=white) ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000) ![Java](https://img.shields.io/badge/Java-orange?logo=openjdk)
 
 ## Featured Projects
-- [](リンク) - 簡潔な説明
+- [C](リンク) - OpenGLを用いた3Dアニメーション（課題制作）
+- [Java](リンク) - 神経衰弱のウィンドウゲーム（課題制作）
+- [HTML, CSS, JavaScript](リンク) - ミッション管理Web（インターン）
 
 ## Contact
 - Email: myuki2026@outlook.jp
