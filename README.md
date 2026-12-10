@@ -6,7 +6,7 @@
 
 ## Tech Stack
 ![Java](https://img.shields.io/badge/PHP-ccc.svg?logo=php&style=flat) ![C](https://img.shields.io/badge/C-A8B9CC?logo=C&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css&logoColor=white)
-[PHP](https://img.shields.io/badge/PHP-ccc.svg?logo=php&style=flat)
+![PHP](https://img.shields.io/badge/PHP-ccc.svg?logo=php&style=flat)
 ## Featured Projects
 - [](リンク) - 簡潔な説明
 
