@@ -5,7 +5,8 @@
 現在は情報工学を中心に音響や光学、探索手法について学んでいます。
 
 ## Tech Stack
-![Java](https://img.shields.io/badge/Java-ccc.svg?logo=Java) ![C](https://img.shields.io/badge/C-A8B9CC?logo=C&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000) ![CSS](https://img.shields.io/badge/-CSS-1572B6?logo=css&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=C&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?logo=python&logoColor=ffdd54) ![HTML](https://shields.io/badge/HTML-f06529?logo=html5&logoColor=white&labelColor=f06529) ![CSS](https://img.shields.io/badge/-CSS-1572B6?logo=css&logoColor=white) ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000) ![Java](https://img.shields.io/badge/Java-orange?logo=openjdk)
+
 ## Featured Projects
 - [](リンク) - 簡潔な説明
 
