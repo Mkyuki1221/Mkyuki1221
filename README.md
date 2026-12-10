@@ -5,11 +5,11 @@
 - 現在は情報工学を中心に音響や光学、探索手法について学んでいます。
 
 ## Tech Stack
-Java,C,Python,JavaScript,HTML,CSS
-## GitHub Stats
+- Languages: ![Java](https://img.shields.io/badge/Java-orange?style=flat&logo=openjdk), ![C](https://img.shields.io/badge/C-A8B9CC?logo=C&logoColor=white), Python, JavaScript, HTML, CSS
+- Tools & Frameworks: Unity, blender, viusalStudio,
 
 ## Featured Projects
-- [プロジェクト名](リンク) - 簡潔な説明
+- [](リンク) - 簡潔な説明
 
 ## Contact
 - Email: myuki2026@outlook.jp
